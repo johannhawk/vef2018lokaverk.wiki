@@ -6,20 +6,23 @@ Til að hafa enn meira efni til að vinna með ég mun hafa tónlistarsafn.
 
 Auðvitað þarf það að líta vel út ef ég er bara að fara að búa til safn af kóða og myndum.
 
-***
+Allt þetta mun gefa mér nóg að gögnum til að passa á nokkrar síður.
 
-### Myndir
-### 1. Síða fyrir myndir frá mér eða fundið á netinu
+***
+#### 0. Index Síðan
+
+#### 1. Síða fyrir myndir frá mér eða fundið á netinu
 
 Skipt í myndir frá mér gert í GIMP og svo nokkrar myndir fundið á netinu notað sem efni eða dæmi.
-### 2. Síða fyrir myndatökur
+#### 2. Síða fyrir myndatökur
 Líklega bara myndir af ketti
 #### 3. Síða fyrir hlutir sem ég fékk gefins frá öðrum
 Skipt í kattamyndir og tölvugerðar myndir
 
-### Myndbönd
+`Mun líka geyma myndbönd vegna ég hef ekki nein myndbönd sem ég vil nota til að setja á síðunna sjálfur.`
 
 
-### Tónlist
 #### 4. Síðan fyrir tónlist
 Bara tónlist mér finnst fínt enn ég mun spá í að hafa einhverns skonar spilara sem spilar á meðan einhver skoðar vefsíðuna
+
+Mun hafa skiptingar á hvort tónlistinn sé heimagerð, fundinn á eldgömlu kassetum svo sett á netið og svo önnur tónlist.
