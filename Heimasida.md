@@ -12,3 +12,5 @@ Allt þetta mun gefa mér nóg að gögnum til að passa á nokkrar síður.
 ***
 https://github.com/johannhawk/vef2018lokaverk/wiki/Innihalds-planid
 https://github.com/johannhawk/vef2018lokaverk/wiki/Plonud-forritunarmal
+
+https://github.com/johannhawk/vef2018lokaverk/projects/1
