@@ -25,4 +25,4 @@ _Mun líka geyma myndbönd vegna ég hef ekki nein myndbönd sem ég vil nota ti
 #### 4. Síðan fyrir tónlist
 Bara tónlist mér finnst fínt enn ég mun spá í að hafa einhverns skonar spilara sem spilar á meðan einhver skoðar vefsíðuna
 
-Mun hafa skiptingar á hvort tónlistinn sé heimagerð, fundinn á eldgömlu kassetum svo sett á netið og svo önnur tónlist.
+Mun hafa skiptingar á hvort tónlistinn sé frá einhvern ég þekki, fundinn á eldgömlu kassetum svo sett á netið og svo önnur tónlist.
