@@ -14,3 +14,6 @@ https://github.com/johannhawk/vef2018lokaverk/wiki/Innihalds-planid
 https://github.com/johannhawk/vef2018lokaverk/wiki/Plonud-forritunarmal
 
 https://github.com/johannhawk/vef2018lokaverk/projects/1
+
+***
+https://www.tinymce.com/
