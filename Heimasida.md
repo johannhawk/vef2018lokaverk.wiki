@@ -9,3 +9,4 @@ Auðvitað þarf það að líta vel út ef ég er bara að fara að búa til sa
 Allt þetta mun gefa mér nóg að gögnum til að passa á nokkrar síður.
 
 ***
+https://github.com/johannhawk/vef2018lokaverk/wiki/Innihalds-planid
