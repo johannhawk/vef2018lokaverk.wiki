@@ -12,7 +12,7 @@ Skipt í myndir frá mér gert í GIMP og svo nokkrar myndir fundið á netinu n
 #### 2. Síða fyrir myndatökur
 Líklega bara myndir af ketti
 #### 3. Síða fyrir hlutir sem ég fékk gefins frá öðrum
-Skipt í kattamyndir, tölvugerðar myndir og heimagert tónlist
+Skipt í kattamyndir, tölvugerðar myndir, myndbönd og heimagert tónlist
 #### 4. Síðan fyrir tónlist
 Bara tónlist mér finnst fínt enn ég mun spá í að hafa einhverns skonar spilara sem spilar á meðan einhver skoðar vefsíðuna
 
