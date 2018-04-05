@@ -15,7 +15,7 @@ Allt þetta mun gefa mér nóg að gögnum til að passa á nokkrar síður.
 
 Skipt í myndir frá mér gert í GIMP og svo nokkrar myndir fundið á netinu notað sem efni eða dæmi.
 #### 2. Síða fyrir myndatökur
-Líklega bara myndir af ketti
+Líklega bara myndir af ketti frá mér.
 #### 3. Síða fyrir hlutir sem ég fékk gefins frá öðrum
 Skipt í kattamyndir og tölvugerðar myndir
 
