@@ -15,6 +15,7 @@ Hér munum við setja inn myndir og myndbönd frá öðrum sem okkur líst vel �
 Myndirnar og myndböndin geta verið tölvugerð eða ekki.
 
 #### 2.1 Katta Gallerí
+Auka gallerí
 
 Bara myndir af ketti og ekkert annað!
 
