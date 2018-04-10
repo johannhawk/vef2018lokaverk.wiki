@@ -12,7 +12,7 @@ hvort sem það sé um veðrið, tölvuleiki, mat, bíómyndir, tónlist o.s.frv
 #### 2. "Gallerí"
 Hér munum við setja inn myndir og myndbönd frá öðrum sem okkur líst vel á
 
-Myndböndin geta verið tölvugerð eða ekki.
+Myndirnar og myndböndin geta verið tölvugerð eða ekki.
 
 #### 2.1 Katta Gallerí
 
