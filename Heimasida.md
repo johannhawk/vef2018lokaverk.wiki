@@ -1,6 +1,6 @@
-Ég ætla að vinna á að búa til "vefrænan myndaramma" eða bara safn fyrir hluti sem ég hef skapað á tölvu eða tekið á myndavél sem áhugamál og til gamans. 
+Ég ætla að vinna á að búa til einfaldan blogg síðu og safn eða "Gallerí" fyrir hluti sem ég hef skapað á tölvu eða tekið á myndavél sem áhugamál og til gamans.
 
-Ég mun líka sjá um að spurja fólk sem ég þekki ef þeir vilja gefa eitthvað.
+Ég mun líka sjá um að spurja fólk sem ég þekki ef þeir vilja gefa eitthvað fyrir safnið.
 
 Til að hafa enn meira efni til að vinna með ég mun hafa tónlistarsafn.
 
