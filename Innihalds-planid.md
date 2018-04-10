@@ -1,6 +1,7 @@
 
 
 #### 0. Index Síðan
+Þetta verður heimasíðan sem bindir allar síðurnar saman og hefur tenging til github.
 
 #### 1. Blogg síðan
 Sjálflýsandi titill
