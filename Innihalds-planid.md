@@ -6,9 +6,8 @@
 Heimasíðan mun líka hafa link á github
 
 #### 1. Blogg síðan
-Sjálflýsandi titill
-
-Líklega bara tölvuleikjatal og kvartanir
+Þarna munum við skrifa bara um það sem okkur langar til að skrifa um á tímanum sem við skrifum það,
+hvort sem það sé um veðrið, tölvuleiki, mat, bíómyndir, tónlist o.s.frv.
 
 #### 2. "Gallerí"
 Líklega bara myndir af kettir frá mér og svo kanski myndir og myndbönd frá öðrum
