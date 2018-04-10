@@ -10,8 +10,7 @@ Heimasíðan mun líka hafa link á github
 hvort sem það sé um veðrið, tölvuleiki, mat, bíómyndir, tónlist o.s.frv.
 
 #### 2. "Gallerí"
-Hér munum við setja inn myndir ~~sem munu líklega bara vera myndir af kettum frá mér~~ og svo myndir
-og myndbönd frá öðrum sem okkur líst vel á
+Hér munum við setja inn myndir og myndbönd frá öðrum sem okkur líst vel á
 
 Myndböndin geta verið tölvugerð eða ekki.
 
