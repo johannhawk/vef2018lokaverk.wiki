@@ -17,4 +17,6 @@ https://github.com/johannhawk/vef2018lokaverk/projects/1
 
 ***
 https://www.tinymce.com/
+
+
 https://blog.miguelgrinberg.com/post/the-flask-mega-tutorial-part-i-hello-world
