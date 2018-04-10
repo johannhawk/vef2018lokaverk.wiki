@@ -15,7 +15,7 @@ Hér munum við setja inn myndir og myndbönd frá öðrum sem okkur líst vel �
 Myndirnar og myndböndin geta verið tölvugerð eða ekki.
 
 #### 2.1 Dýra Gallerí
-Auka gallerí
+Auka gallerí sem er hægt að komast á í gegnum index síðuna og gegnum botninum á fyrsta galleríið.
 
 Bara myndir af gæludýrum og ekkert annað!
 
