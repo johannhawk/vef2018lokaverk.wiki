@@ -1,7 +1,9 @@
 
 
 #### 0. Index Síðan
-Þetta verður heimasíðan sem bindir allar síðurnar saman og hefur tenging til github.
+Þetta verður heimasíðan á henni verða upplýsingar um síðuna, hvað hún er og hvað þú getur gert og skoðað.
+Á heimasíðunni munu líka vera linkar á allar síðunar, sem sagt Blogg síðuna, Gallerí og tónlist.
+Heimasíðan mun líka hafa link á github
 
 #### 1. Blogg síðan
 Sjálflýsandi titill
