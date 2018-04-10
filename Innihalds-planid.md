@@ -17,7 +17,7 @@ Myndirnar og myndböndin geta verið tölvugerð eða ekki.
 #### 2.1 Katta Gallerí
 Auka gallerí
 
-Bara myndir af ketti og ekkert annað!
+Bara myndir af gæludýrum og ekkert annað!
 
 #### 3. Síðan fyrir tónlist
 Þarna munum við setja inn fult af tónlist sem okkur líst vel á sem fólk getur hlustað á.
