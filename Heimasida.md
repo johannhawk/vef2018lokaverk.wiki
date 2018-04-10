@@ -1,12 +1,12 @@
-Ég ætla að vinna á að búa til einfaldan blogg síðu og safn eða "Gallerí" fyrir hluti sem ég hef skapað á tölvu eða tekið á myndavél sem áhugamál og til gamans.
+Við ætlum að vinna á að búa til einfaldan blogg síðu og safn eða "Gallerí" fyrir hluti sem ég hef skapað á tölvu eða tekið á myndavél sem áhugamál og til gamans.
 
-Ég mun líka sjá um að spurja fólk sem ég þekki ef þeir vilja gefa eitthvað fyrir safnið.
+Við munum líka spyrja fólk sem við þekkjum og sjá ef þau vilja gefa okkur eitthvað til að vinna með fyrir safnið.
 
-Til að hafa enn meira efni til að vinna með ég mun hafa tónlistarsafn.
+Til að hafa en meira efni til að vinna með munum við hafa tónlistarsafn.
 
-Auðvitað þarf það að líta vel út ef ég er bara að fara að búa til safn af kóða og myndum.
+Auðvitað þarf þetta það að líta vel út ef þetta er bara safn af kóða og myndum og munum við því stíla síðuna simplistic.
 
-Allt þetta mun gefa mér nóg að gögnum til að passa á nokkrar síður.
+Allt þetta mun gefa okkur nóg að gögnum til að setja inn á nokkrar síður.
 
 
 ***
