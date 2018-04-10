@@ -10,11 +10,12 @@ Heimasíðan mun líka hafa link á github
 hvort sem það sé um veðrið, tölvuleiki, mat, bíómyndir, tónlist o.s.frv.
 
 #### 2. "Gallerí"
-Líklega bara myndir af kettir frá mér og svo kanski myndir og myndbönd frá öðrum
+Hér munum við setja inn myndir sem munu líklega bara vera myndir af kettum frá mér og svo myndir
+og myndbönd frá öðrum sem okkur líst vel á
 
-Ég set myndbönd hér þótt þau eru tölvugerð eða ekki.
+Myndböndin geta verið tölvugerð eða ekki.
 
 #### 3. Síðan fyrir tónlist
-Bara tónlist mér finnst fínt enn ég mun spá í að hafa einhverns skonar spilara sem spilar á meðan einhver skoðar vefsíðuna
-
-Mun hafa skiptingar á hvort tónlistinn sé frá einhvern ég þekki, fundinn á eldgömlu kassetum svo sett á netið og svo önnur tónlist.
+Þarna munum við setja inn fult af tónlist sem okkur líst vel á sem fólk getur hlustað á.
+Með þeim lögum sem koma inn munu fylgja upplýsingar um það lag og linkur á þann stað sem við
+fundum það á.
