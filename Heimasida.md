@@ -1,4 +1,4 @@
-Við ætlum að vinna á að búa til einfaldan blogg síðu og safn eða "Gallerí" fyrir hluti sem ég hef skapað á tölvu eða tekið á myndavél sem áhugamál og til gamans.
+Við ætlum að vinna á að búa til einfaldan blogg síðu og safn eða "Gallerí" fyrir hluti sem Jóhann hefur skapað á tölvu eða tekið á myndavél og Hrannar með tölvuleikja skjámyndir sem áhugamál og til gamans.
 
 Við munum líka spyrja fólk sem við þekkjum og sjá ef þau vilja gefa okkur eitthvað til að vinna með fyrir safnið.
 
